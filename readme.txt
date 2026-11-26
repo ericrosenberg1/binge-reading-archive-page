@@ -2,10 +2,10 @@
 Contributors: Eric1985
 Tags: archive, posts listing, binge reading, all themes
 Donate link: http://narrowbridgemedia.com/
-Requires at least: 6.0
+Requires at least: 6.4
 Requires PHP: 8.0
-Tested up to: 7.1
-Stable tag: 0.70
+Tested up to: 7.2
+Stable tag: 0.71
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,7 @@ A plugin to create an "all posts since this site started by month" listing. Work
 == Description ==
 This plugin displays all posts by month in a chronological format for easy binge reading. You can simply add the shortcode `[binge_archive]` anywhere on your site to create a month-by-month archive of every post. It's a great way for new readers to dive into your entire blog history!
 
-Requires WordPress 6.0+ and PHP 8.0+ (WordPress 6.4+ and PHP 8.3+ recommended). Tested up to WordPress 7.1 and PHP 8.5.
+Requires WordPress 6.4+ and PHP 8.0+ (WordPress 6.5+ and PHP 8.2+ recommended). Tested up to WordPress 7.2 and PHP 8.5.
 
 For more details, visit the official plugin page here:
 [https://ericrosenberg.com/binge-reading-archive-page-template-for-wordpress/](https://ericrosenberg.com/binge-reading-archive-page-template-for-wordpress/)
@@ -57,6 +57,9 @@ Yes, there is a settings page under "Settings" → "Binge Reading Archive" where
 2. The settings page under Settings → Binge Reading Archive.
 
 == Upgrade Notice ==
+= 0.71 =
+Confirms compatibility with WordPress 7.2.
+
 = 0.70 =
 Fixes settings saving on some hosts and the uninstall option, which now keeps your settings unless you tick the removal box.
 
@@ -82,6 +85,11 @@ This release adds post type and sort-order options, post counts, jump-to-year na
 Significant improvements have been introduced, including year/month heading controls and formatting options. Please visit the new settings page under "Settings" → "Binge Reading Archive" to configure or update your preferences. You can also choose whether to remove plugin data from your database upon uninstall.
 
 == Changelog ==
+= 0.71 =
+* Tested up to WordPress 7.2.
+* Set the minimum WordPress version in the readme to 6.4, matching the plugin header.
+* Removed the duplicate "Tested up to" line from the plugin header.
+
 = 0.70 =
 * Fixed: settings are now saved before the page loads, so the redirect after saving works on every host.
 * Fixed: uninstalling no longer deletes settings when "remove data" is unchecked.

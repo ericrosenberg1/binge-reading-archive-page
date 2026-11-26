@@ -3,10 +3,9 @@
  * Plugin Name: Binge Reading Archive Page
  * Plugin URI:  https://ericrosenberg.com/binge-reading-archive-page-template-for-wordpress/
  * Description: Display all posts month-by-month for binge reading. Uses your theme's styling by default. Supports optional category filtering and flexible month formats.
- * Version:     0.70
+ * Version:     0.71
  * Requires at least: 6.4
  * Requires PHP: 8.0
- * Tested up to: 7.1
  * PHP tested up to: 8.5
  * Recommended: WordPress 6.5+, PHP 8.2+
  * Author:      Eric Rosenberg
@@ -774,6 +773,7 @@ function brap_admin_page() {
 	try {
 		ob_start();
 		brap_render_admin_page();
+		// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Buffered markup from brap_render_admin_page(), where each value is escaped as it prints.
 		echo ob_get_clean();
 	} catch ( \Throwable $e ) {
 		if ( ob_get_level() ) {
